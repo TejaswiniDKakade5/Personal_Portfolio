@@ -1,0 +1,320 @@
+/* Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Luxurious+Roman&family=Ubuntu:wght@300;400;500;700&display=swap');
+
+/* Global Resets */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Ubuntu', sans-serif;
+    background-color: #fcfcfc;
+    color: #333;
+}
+
+/* Navbar Styling */
+.navbar { 
+    position: fixed;
+    width: 100%;
+    padding: 15px 0;
+    font-family: 'Ubuntu', sans-serif;
+    transition: all 0.3s ease;
+    z-index: 1050; /* Keep strictly on top of all images/cards */
+    background: transparent;
+}
+
+/* Sticky Navbar Styles */
+.navbar.sticky {
+    padding: 12px 0;
+    background: crimson !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff !important;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-size: 16px;
+    margin: 0 5px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-item.active .nav-link {
+    color: #fff !important;
+}
+
+/* Home Section Styling */
+.home {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("t2.jpg") no-repeat center center/cover;
+    height: 100vh;
+    color: #fff;
+    min-height: 500px;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.max-width {
+    max-width: 1200px;
+    width: 100%;
+    padding: 0 30px;
+    margin: auto;
+}
+
+.home .home-content {
+    width: 100%;
+}
+
+.home .home-content .text-1 {
+    font-size: 28px;
+    font-weight: 300;
+}
+
+.home .home-content .text-2 {
+    font-size: 65px;
+    font-weight: 700;
+    margin: 5px 0;
+    letter-spacing: -1px;
+}
+
+.home .home-content .text-3 {
+    font-size: 35px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.home .home-content .text-3 span {
+    color: crimson;
+    font-weight: 700; 
+}
+
+.home .home-content a {
+    display: inline-block;
+    background: crimson;
+    color: #fff;
+    font-size: 22px;
+    padding: 10px 30px;
+    border-radius: 6px;
+    border: 2px solid crimson;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.home .home-content a:hover {
+    color: crimson;
+    background: transparent;
+    text-decoration: none;
+}
+
+/* About Section Styling */
+.about {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.about img {
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    max-width: 100%;
+    height: auto;
+}
+
+.about img:hover {
+    transform: scale(1.02);
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* Services Section Styling */
+.services {
+    background-color: #f9f9f9;
+}
+
+.services .card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    margin-bottom: 30px;
+    width: 100%; /* Fully responsive and flexible */
+}
+
+.services .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.services .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.services .card-body {
+    padding: 25px;
+}
+
+.services .card-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.services .card-text {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Skills Section Styling */
+.skills {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.skills h2 {
+    font-weight: 700;
+    color: #222;
+}
+
+.progress {
+    background-color: #e9ecef;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    border-radius: 6px;
+    transition: width 1s ease;
+}
+
+/* Contact Form Styling */
+.contact-section {
+    background-color: #f9f9f9;
+}
+
+.contact-section form {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.contact-section .form-control {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 12px;
+    transition: all 0.3s ease;
+}
+
+.contact-section .form-control:focus {
+    border-color: crimson;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.contact-section button[type="submit"] {
+    background-color: crimson;
+    border-color: crimson;
+    padding: 10px 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.contact-section button[type="submit"]:hover {
+    background-color: #bd102b;
+    border-color: #bd102b;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #111;
+    padding: 20px 0;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 991px) {
+    .home .home-content .text-2 {
+        font-size: 55px;
+    }
+    
+    .home .home-content .text-3 {
+        font-size: 30px;
+    }
+    
+    .navbar-collapse {
+        background-color: rgba(220, 53, 69, 0.98); /* Crimson background for mobile collapse menu */
+        padding: 15px;
+        border-radius: 8px;
+        margin-top: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+}
+
+@media (max-width: 768px) {
+    .about img {
+        margin-bottom: 30px;
+    }
+    
+    .home .home-content .text-1 {
+        font-size: 22px;
+    }
+    
+    .home .home-content .text-2 {
+        font-size: 45px;
+    }
+    
+    .home .home-content .text-3 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .max-width {
+        padding: 0 15px;
+    }
+    
+    .home .home-content .text-2 {
+        font-size: 38px;
+    }
+    
+    .home .home-content .text-3 {
+        font-size: 22px;
+    }
+}
+
+/* Typewriter Cursor Effect */
+.typing {
+    color: crimson;
+    font-weight: 700;
+    border-right: 3px solid crimson;
+    padding-right: 5px;
+    animation: blink-caret 0.75s step-end infinite;
+}
+
+/* The typewriter cursor effect */
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: crimson; }
+}
